@@ -1,8 +1,8 @@
 class ZsaHelper < Formula
   desc "Unofficial overlay with the active layer of a ZSA Voyager keyboard"
   homepage "https://github.com/ajmasia/macos-zsa-helper"
-  url "https://github.com/ajmasia/macos-zsa-helper/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "a05f4ad4a0b66da03b0ad7a4defb1f9df4655ff5fa0ad035bc4f824421fce35e"
+  url "https://github.com/ajmasia/macos-zsa-helper/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "2b746686bd7be17c9ef3dca8ff2ba65fb8e5a7028fe02c363f7d2d7e78255b4f"
   license "GPL-3.0-or-later"
   head "https://github.com/ajmasia/macos-zsa-helper.git", branch: "main"
 
